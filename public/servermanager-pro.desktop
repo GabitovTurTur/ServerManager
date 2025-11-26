@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=2.0.0
+Name=ServerManager Pro
+Comment=Professional Server Management Tool
+Exec=/opt/ServerManager Pro/servermanager-pro
+Icon=/opt/ServerManager Pro/icon.png
+Terminal=false
+Type=Application
+Categories=Development;Network;
+StartupWMClass=ServerManager Pro
